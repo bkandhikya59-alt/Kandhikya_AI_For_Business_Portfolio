@@ -19,6 +19,8 @@ Throughout this course, I used generative AI tools such as ChatGPT to support my
 ## Projects Completed in This Course<br>
 
 - Project 1 Chapter 1: Machine Learning Review<br>
+  - Chapter 1: Google Colab sign-in screenshot (introductory assignment evidence).<br>
+  - Supplement: Week 1 End-to-End Machine Learning Project (Chapter 2), including California housing data analysis and regression model evaluation.<br>
 - Project 2 Chapter 3: Classification<br>
 - Project 3 Chapter 5: Support Vector Machines<br>
 - Project 4 Chapter 6: Decision Trees<br>
